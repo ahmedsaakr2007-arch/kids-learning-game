@@ -20,9 +20,9 @@ python3 -m http.server 8000
 
 ```
 index.html          the game (single page, inline CSS + JS bundle)
-assets/char-*.webp  26 character images, 512x512, transparent
+assets/char-*.webp  26 character images at 256px (512px masters in assets/master/)
 shots/              screenshots at phone and desktop width
 ```
 
 The shop lists 25 characters, unlocked by the stars a player earns. The images are Ahmed's own
-characters, cut from his character sheet and saved here without loss. See [CREDITS.md](CREDITS.md).
+characters, supplied as PNGs and served as scaled-down copies of the same framing. See [CREDITS.md](CREDITS.md).

@@ -84,6 +84,46 @@
 
 .kg-locked-card{border:1px solid #D1D5DB;background:#fff}
 .kg-arabic-card{min-height:12.75rem}
+
+/* --- white base pass: white page, near-white surfaces, one dark block, stronger motion --- */
+html{background:#fff}
+body{background-color:#fff!important;
+ background-image:radial-gradient(circle at 90% -8%,rgba(255,200,0,.16) 0 64px,transparent 65px),
+  radial-gradient(rgba(28,176,246,.13) 2.4px,transparent 3px)!important;
+ background-size:auto,24px 24px!important;background-repeat:repeat!important}
+.bg-\[\#fff0dd\],.bg-\[\#fff8e0\],.bg-\[\#fff8ec\],.bg-\[\#fff7ed\],.bg-\[\#ffedd5\]{background-color:#F5F8FC!important}
+.kg-picture-card{background:linear-gradient(160deg,#fff,#F2F7FC)!important}
+[class*="shadow-[0_4px_0_#e2e8f0]"],[class*="shadow-[0_3px_0_#e2e8f0]"]{border:1px solid #E7ECF3}
+.kg-hero{background:linear-gradient(135deg,#17242D,#0E1A21)!important;box-shadow:0 6px 0 #0A1218!important}
+.kg-hero p{color:#fff!important}
+.kg-hero p+p{color:rgba(255,255,255,.74)!important}
+@keyframes kg-in{from{opacity:0;transform:translateY(16px) scale(.975)}to{opacity:1;transform:none}}
+@keyframes kg-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes kg-glow{0%,100%{box-shadow:0 6px 0 #1899d6,0 0 0 0 rgba(28,176,246,.35)}50%{box-shadow:0 6px 0 #1899d6,0 0 0 10px rgba(28,176,246,0)}}
+.kg-hero{animation:kg-in .5s cubic-bezier(.22,1,.36,1) both}
+.kg-hero img{animation:kg-float 4.5s ease-in-out infinite}
+.kg-subject-card,.kg-arabic-card{animation:kg-in .5s cubic-bezier(.22,1,.36,1) both;
+ transition:transform .18s cubic-bezier(.22,1,.36,1),box-shadow .18s ease}
+.kg-subject-card:hover,.kg-arabic-card:hover{transform:translateY(-3px)}
+.kg-subject-card:active,.kg-arabic-card:active{transform:translateY(3px) scale(.99)}
+.kg-subject-card:nth-of-type(2){animation-delay:.05s}
+.kg-subject-card:nth-of-type(3){animation-delay:.1s}
+.kg-subject-card:nth-of-type(4){animation-delay:.15s}
+.kg-shop-grid>button{animation:kg-in .42s cubic-bezier(.22,1,.36,1) both;
+ transition:transform .16s cubic-bezier(.22,1,.36,1),border-color .16s,box-shadow .16s}
+.kg-shop-grid>button:hover{transform:translateY(-2px)}
+.kg-shop-grid>button:active{transform:scale(.965)}
+.kg-shop-grid>button:nth-child(3n+1){animation-delay:.02s}
+.kg-shop-grid>button:nth-child(3n+2){animation-delay:.06s}
+.kg-shop-grid>button:nth-child(3n){animation-delay:.1s}
+
+/* --- measured cost: the per-image drop-shadow filter re-rasterises on every scroll frame,
+   and mounting 25 cards at once blocks the main thread. Both are handled here. --- */
+.kg-shop-grid>button{content-visibility:auto;contain-intrinsic-size:auto 8.5rem}
+.kg-shop-grid img{filter:none!important}
+@media (prefers-reduced-motion:reduce){
+ .kg-hero,.kg-hero img,.kg-subject-card,.kg-arabic-card,.kg-shop-grid>button{animation:none!important;transition:none!important}
+}
 </style>
   </head>
   <body>
