@@ -1,4 +1,4 @@
-# لعبة تعليمية للأطفال — Kids Learning Game
+# درجة (DARAJA) · ألعاب تعليمية للأطفال
 
 An Arabic, right-to-left learning game for primary and preparatory students: English, German
 and programming lessons with mini-games, a short placement test, stars and a character shop
