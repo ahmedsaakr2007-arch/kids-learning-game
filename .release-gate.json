@@ -1,0 +1,21 @@
+{
+  "runtime": "static",
+  "url": "https://ahmedsaakr2007-arch.github.io/kids-learning-game",
+  "forbid": [],
+  "pages": [
+    {
+      "path": "/",
+      "contains": [
+        "<title>درجة",
+        "manifest.webmanifest"
+      ]
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "html": false,
+      "contains": [
+        "icons"
+      ]
+    }
+  ]
+}
